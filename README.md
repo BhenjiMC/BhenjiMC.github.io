@@ -26,17 +26,6 @@ Files
 | `style.css` | Colours, fonts and layout |
 | `script.js` | Journey graph and contact form |
 
-Updating my journey
-
-The graph data is at the top of `script.js`. As I progress, I change each step's `st` value to `'done'`, `'now'` or `'goal'`:
-
-```js
-const steps = [
-  {name:'The basics',     skills:'HTML · CSS · Python · SQL', st:'done'},
-  {name:'Learning now',   skills:'Node.js · APIs',            st:'now'},
-  {name:'Full-stack app', skills:'my goal',                   st:'goal'}
-];
-```
 
 Contact
 
