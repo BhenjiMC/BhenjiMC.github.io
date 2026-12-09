@@ -46,7 +46,7 @@
   f.addEventListener('submit', e => {
     e.preventDefault();
     const n = document.getElementById('cname').value.trim();
-    out.textContent = `Thanks${n ? ', ' + n : ''}! This is a demo form, so nothing was sent. On a real site, connect it to a form service such as Formspree.`;
+    out.textContent = `Thanks${n ? ', ' + n : ''}! This is a demo fcorm, so nothing was sent. For any enquiries, please email me on the provided emai.`;
     f.reset();
   });
 
